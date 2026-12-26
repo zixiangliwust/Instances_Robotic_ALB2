@@ -5,7 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [1.2.0] - 2026-12-26
+
+### Added
+- README sections for U-shaped robotic ALBP, sequence-dependent setup-time variants, and the cost-oriented setup-time variant, including references [2]–[4].
+- Explicit folder mapping for `Instances/`, `Instances_with_Low_Setup/`, `Instances_with_High_Setup/`, and `Instances_Cost_RALBP_With_Setup/`.
+- Team GitHub repositories link in the README.
+
+### Changed
+- Clarified that the U-shaped variant reuses the base instance data and that the cost-oriented variant optimizes cycle time and robot purchasing cost simultaneously.
+- Standardized README and reference formatting.
 
 ## [1.1.0] - 2026-10-21
 
